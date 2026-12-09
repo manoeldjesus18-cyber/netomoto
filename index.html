@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#b5121b">
+  <meta name="description" content="NetoMoto Peças — peças e acessórios para motos em Rosário-MA.">
+  <title>NetoMoto Peças | Peças para motos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">NM</span><span>NetoMoto <b>Peças</b><small>Rosário – MA</small></span></a>
+    <a class="whatsapp top-whatsapp" href="#" data-whatsapp>Fale pelo WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">PEÇAS E ACESSÓRIOS PARA MOTOS</p>
+        <h1>Sua moto merece<br><span>o melhor cuidado.</span></h1>
+        <p>Encontre produtos para manutenção e cuidado da sua moto. Consulte disponibilidade e faça seu pedido pelo WhatsApp.</p>
+        <a class="button button-light" href="#catalogo">Ver produtos</a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="wheel wheel-one"></div><div class="wheel wheel-two"></div><div class="bike-line">NM</div></div>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="section-heading">
+        <div><p class="eyebrow">NOSSO CATÁLOGO</p><h2>Encontre sua peça</h2></div>
+        <span id="product-count" class="count">Carregando produtos…</span>
+      </div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Buscar produto…" aria-label="Buscar produto">
+        <select id="category" aria-label="Filtrar por categoria"><option value="">Todas as categorias</option></select>
+      </div>
+      <div id="status" class="status" role="status">Carregando catálogo…</div>
+      <div id="products" class="products"></div>
+    </section>
+
+    <section class="contact">
+      <div><p class="eyebrow">PRECISA DE AJUDA?</p><h2>Fale com a NetoMoto Peças</h2><p>Consulte preços, disponibilidade e tire suas dúvidas diretamente pelo WhatsApp.</p></div>
+      <a class="button button-red" href="#" data-whatsapp>Chamar no WhatsApp</a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> NetoMoto Peças</span><span>Rosário – Maranhão</span></footer>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
